@@ -1,0 +1,11 @@
+# Staunton Ave, Winter Park, FL 32789: Homes & Values
+
+> 39 homes on Staunton Ave, Winter Park, FL 32789. Median assessed value: $306,270. Built between 1935 and 1987.
+
+## What the data shows
+
+1. 39 homes on Staunton Ave, Winter Park, FL 32789. Median assessed value: $306,270. Built between 1935 and 1987.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/home/fl/32789/staunton-ave](https://www.aptologia.com/us/home/fl/32789/staunton-ave)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
